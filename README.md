@@ -1,42 +1,48 @@
 ## About This Portfolio
-This portfolio showcases technical documentation I’ve created across a range of industries and for diverse audiences. It demonstrates my ability to produce accurate, well-structured, and implementation-ready content tailored to developers, engineers, auditors, and enterprise users. The samples highlight my skill in translating complex technical concepts into clear, actionable guidance while maintaining compliance, usability, and consistency. The included examples are as follows:
-* **ACS Ransomware Whitepaper** – Analysis of threats, prevention, and response strategies for securing critical systems.
-* **Cisco TEO Auditor Training Guide.pdf** – Step-by-step manual ensuring audit consistency and compliance.
-* **Cisco TEO Process Automation Guide for SAP BOBJ Accelerator** – Documentation for Cisco TEO users detailing process automation workflows within the SAP BOBJ Accelerator.
-* **Data_Processing_Agreement_SOW** – Statement of Work (SOW) supplementing the Master Supplier Agreement between <COMPANY REDACTED> and Supplier and governing Supplier’s processing of <COMPANY REDACTED> Personal Data.
-* **Gimmal ERP-Link iNet.DM 4** – Technical guide for ERP integration and system connectivity.
-* **IAC 3.1 Configuration Guide** – User-focused setup and configuration manual for software or hardware systems.
-* **MOST Semiconductor Data Sheet** – Detailed specifications, operating conditions, and performance characteristics for engineering use.
-* **PS5 Quick Start Guide** – Simplified hardware setup instructions with visuals for fast onboarding.
-* **REST API Project** – End-to-end integration guide including technical specifications, use cases, and implementation strategies.
-* **Advanced Services General Assumptions and Exclusions SOW** – General assumptions and exclusions that have been incorporated into SOW with Cisco.
-* **TIDAL Playbook** – Operational guide outlining workflows, best practices, and troubleshooting.
-* **The 3dfx Voodoofiles Forum** – Overview of 3dfx graphics card issues and solutions, providing troubleshooting, compatibility guidance, and performance support using practical and community expertise.
-* **Amazon Vendor Enrollment and Contact SOP** – This document serves as the Standard Operating Procedure (SOP) for Vendors to self-test and certify, enroll, request their ASIN portfolio packaging certification status, and contact Amazon with other general questions about Amazon’s Ship in Product Packaging (SIPP) Program.
-* **Enterprise Scheduler Whitepaper** – Advanced scheduling strategies for large-scale enterprise environments.
-* **Service Description: Security Design Assessment (SDA)** – This document describes the Security Design Assessment (SDA).
 
-For additional samples or project-specific requests, I am happy to provide more documentation or discuss how my experience aligns with your needs.
-## My Documentation Process
-As a Principal Technical Writer, I create clear, practical, and scalable documentation for APIs, cloud, and DevOps platforms. I translate complex architectures, workflows, and system integrations into user-friendly guides that align with engineering intent and operational requirements. My work ensures developers and enterprise teams can implement, configure, and support solutions efficiently while reducing ambiguity, accelerating onboarding, and improving cross-team collaboration. I also standardize documentation through templates, version control, and governance practices to maintain consistency, accuracy, and long-term usability across large-scale technical environments.
+This portfolio contains technical documents I've written for developers, engineers, auditors, and enterprise users across several industries. Each one takes a complicated system and turns it into something a reader can follow and act on.
 
-My process is as follows:
+**Samples**
 
-* Create clear, scalable documentation for APIs, cloud, and DevOps platforms (AWS, Azure, Salesforce, ServiceNow, SAP, Dynamics 365).
-* Review code, test functionality, and validate workflows with engineers to ensure technical accuracy.
-* Standardize content with templates, metadata, naming conventions, and version control for consistency and governance.
-* Publish centralized documentation that supports adoption, compliance, and operational efficiency.
+- **ACS Ransomware Whitepaper**: Threats, prevention, and response for securing critical systems.
+- **Cisco TEO Auditor Training Guide**: Step-by-step manual that keeps audits consistent and compliant.
+- **Cisco TEO Process Automation Guide for SAP BOBJ Accelerator**: Process automation workflows for Cisco TEO users.
+- **Data Processing Agreement SOW**: Statement of work supplementing the Master Supplier Agreement and governing how the supplier processes personal data.
+- **Gimmal ERP-Link iNet.DM 4**: Technical guide to ERP integration and system connectivity.
+- **IAC 3.1 Configuration Guide**: Setup and configuration manual for end users.
+- **MOST Semiconductor Data Sheet**: Specifications, operating conditions, and performance characteristics for engineers.
+- **PS5 Quick Start Guide**: Hardware setup with visuals for fast onboarding.
+- **REST API Project**: Integration guide with technical specifications, use cases, and implementation strategies.
+- **Advanced Services General Assumptions and Exclusions SOW**: Standard assumptions and exclusions built into SOWs with Cisco.
+- **TIDAL Playbook**: Operational guide with workflows, best practices, and troubleshooting.
+- **The 3dfx Voodoofiles Forum**: 3dfx graphics card issues and fixes, covering troubleshooting, compatibility, and performance.
+- **Amazon Vendor Enrollment and Contact SOP**: How vendors self-test, certify, enroll, check their ASIN packaging certification status, and contact Amazon about the Ship in Product Packaging (SIPP) program.
+- **Enterprise Scheduler Whitepaper**: Scheduling strategies for large enterprise environments.
+- **Service Description: Security Design Assessment (SDA)**: Description of the Security Design Assessment service.
 
-**Outcome**: Delivers accurate, standardized, and scalable documentation for APIs, cloud, and DevOps platforms, improving efficiency, onboarding, and adoption across complex systems.
+I'm happy to share more samples or talk about a specific project.
 
-## Evidence of Exceptional Ability
-### Language and Communication Proficiency
-* **Challenge:** Inconsistent tone and style when integrating new content into existing documentation.
-* **Solution:** Adapted content to match the original voice, structure, and audience while maintaining technical accuracy.
-* **Result:** Improved clarity, coherence, and user satisfaction, enabling teams to communicate more effectively and save time.
-### Rapid Information Integration
-* **Challenge:** Complex data and documentation slowed decision-making and execution.
-* **Solution:** Quickly extracted, prioritized, and summarized key information into actionable insights.
-* **Result:** Enabled faster decisions, improved efficiency, and reduced cognitive load for stakeholders.
-## Conclusion
-These examples show my ability to take complex technical challenges and turn them into clear, practical documentation that helps teams work more efficiently and make better decisions. I focus on accuracy and usability, creating content that supports day-to-day operations while also contributing to broader business goals. My work ensures that technical information is easy to understand, actionable, and aligned with users and the organization.
+## How I Work
+
+I'm a principal technical writer focused on APIs, cloud, and DevOps platforms. I write for the people who have to implement, configure, and support these systems, and I work from what the engineers actually built.
+
+1. **Learn the system.** I review the code, run the features, and walk through workflows with engineers so the docs match how the product behaves.
+2. **Write for the reader.** I document APIs, cloud, and DevOps platforms (AWS, Azure, Salesforce, ServiceNow, SAP, Dynamics 365) in language developers and enterprise teams can follow.
+3. **Keep it consistent.** I use templates, metadata, naming conventions, and version control so the docs stay uniform as they grow.
+4. **Publish in one place.** Everything lives in a central location, so teams can find it and trust it.
+
+## Selected Examples
+
+**Matching an existing voice**
+- *Problem:* New content didn't match the tone and style of the existing documentation.
+- *What I did:* Rewrote it to fit the original voice, structure, and audience, keeping the technical details accurate.
+- *Result:* The documentation read as one set, and teams spent less time rewording.
+
+**Cutting through dense source material**
+- *Problem:* Long, complex documentation slowed down decisions.
+- *What I did:* Pulled out the key points, put them in priority order, and summarized them.
+- *Result:* Stakeholders got to decisions faster with less to read.
+
+## In Closing
+
+I take complicated technical problems and write them up so people can use them. I care most about accuracy and usability, and about documentation that supports daily operations as well as larger business goals.
