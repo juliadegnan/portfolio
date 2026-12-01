@@ -1,8 +1,8 @@
 ## About This Portfolio
 This portfolio showcases technical documentation I’ve created across a range of industries and for diverse audiences. It demonstrates my ability to produce accurate, well-structured, and implementation-ready content tailored to developers, engineers, auditors, and enterprise users. The samples highlight my skill in translating complex technical concepts into clear, actionable guidance while maintaining compliance, usability, and consistency. The included examples are as follows:
 * **ACS Ransomware Whitepaper** – Analysis of threats, prevention, and response strategies for securing critical systems.
-* **Auditor Training Guide** – Step-by-step manual ensuring audit consistency and compliance.
-* **Cisco TEO—Process Automation Guide for SAP BOBJ Accelerator** – Documentation for Cisco TEO users detailing process automation workflows within the SAP BOBJ Accelerator.
+* **Cisco TEO Auditor Training Guide.pdf** – Step-by-step manual ensuring audit consistency and compliance.
+* **Cisco TEO Process Automation Guide for SAP BOBJ Accelerator** – Documentation for Cisco TEO users detailing process automation workflows within the SAP BOBJ Accelerator.
 * **Data_Processing_Agreement_SOW** – Statement of Work (SOW) supplementing the Master Supplier Agreement between <COMPANY REDACTED> and Supplier and governing Supplier’s processing of <COMPANY REDACTED> Personal Data.
 * **Gimmal ERP-Link iNet.DM 4** – Technical guide for ERP integration and system connectivity.
 * **IAC 3.1 Configuration Guide** – User-focused setup and configuration manual for software or hardware systems.
@@ -39,4 +39,4 @@ My process is as follows:
 * **Solution:** Quickly extracted, prioritized, and summarized key information into actionable insights.
 * **Result:** Enabled faster decisions, improved efficiency, and reduced cognitive load for stakeholders.
 ## Conclusion
-These examples show my ability to take complex technical challenges and turn them into clear, practical documentation that helps teams work more efficiently and make better decisions. I focus on accuracy and usability, creating content that supports day-to-day operations while also contributing to broader business goals. My work ensures that technical information is easy to understand, actionable, and aligned with the needs of both users and the organization.
+These examples show my ability to take complex technical challenges and turn them into clear, practical documentation that helps teams work more efficiently and make better decisions. I focus on accuracy and usability, creating content that supports day-to-day operations while also contributing to broader business goals. My work ensures that technical information is easy to understand, actionable, and aligned with users and the organization.
