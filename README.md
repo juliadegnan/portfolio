@@ -27,23 +27,23 @@ To keep large documentation sets consistent, I use templates, naming conventions
 
 ## Samples
 
-- [Amazon Vendor Enrollment and Contact SOP](...): The procedure vendors follow to self-test, certify, enroll, check packaging certification status, and contact Amazon about the Ship in Product Packaging (SIPP) program.
-- [Azure Resource Manager Template Runbook](…): Instructions for creating a PowerShell runbook that deploys an Azure Storage account from a Resource Manager template stored in Azure Storage.
-- [Cisco ACS Ransomware Whitepaper](…): An analysis of ransomware threats, with guidance on prevention and response for critical systems.
-- [Cisco Automation BOBJ Accelerator Process Automation](…): Instructions for importing SAP automation packs using the Automation Pack Import Wizard.
-- [Cisco Configurable Deployment Service](…): A description of the deployment activities and deliverables in Cisco Advanced Services' Configurable Services.
-- [Cisco IAC 3.1 Configuration Guide](…): Instructions for configuring Cisco Intelligent Automation for Cloud (IAC).
-- [Cisco IT Automation Whitepaper](…): A whitepaper explaining two types of enterprise IT automation software, how they differ, and how they work together to automate IT operations.
-- [Cisco TEO Auditor Training Guide](…): A step-by-step training manual that supports consistent, compliant audits.
-- [Data Processing Agreement SOW](…): Controller-to-processor terms and conditions for a data processing agreement.
-- [Gimmal ERP-Link Administration Guide (partial)](…): An administration guide for Gimmal ERP-Link, covering how administrators configure and manage the product.
-- [Gimmal ERP-Link iNet.DM 4](…): Instructions for installing and configuring the Gimmal Link Suite components.
-- [MOST Semiconductor Data Sheet](…): Specifications, operating conditions, and performance characteristics for engineers.
-- [OneVizion Jurisdiction & Contacts Import Runbook](…): The standard operating procedure for importing Jurisdiction and Contact records into OneVizion.
-- [PS5 Quick Start Guide](…): A visual quick start guide that walks new PS5 owners through hardware setup, from unboxing and connecting to a TV to powering on for the first time.
-- [PayQuicker REST API Documentation](…): Getting-started documentation for PayQuicker's REST API, including technical specifications, use cases, and implementation guidance.
-- [TIDAL Enterprise Scheduler (TES) Playbook](…): Workflows, best practices, and troubleshooting for TIDAL Enterprise Scheduler.
-- [The 3dfx Voodoofiles Forum](…): A reference for 3dfx graphics card issues, covering troubleshooting, compatibility, and performance.
+- [Amazon Vendor Enrollment and Contact SOP](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Vendor%20Enrollment%20and%20Contact%20SOP.pdf): The procedure vendors follow to self-test, certify, enroll, check packaging certification status, and contact Amazon about the Ship in Product Packaging (SIPP) program.
+- [Azure Resource Manager Template Runbook](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Azure%20Resource%20Manager%20Template_Runbook.pdf): Instructions for creating a PowerShell runbook that deploys an Azure Storage account from a Resource Manager template stored in Azure Storage.
+- [Cisco ACS Ransomware Whitepaper](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/ACS-Ransomware-Whitepaper.pdf): An analysis of ransomware threats, with guidance on prevention and response for critical systems.
+- [Cisco Automation BOBJ Accelerator Process Automation](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Automation_BOBJ_Accelerator_ProcessAutomation.pdf): Instructions for importing SAP automation packs using the Automation Pack Import Wizard.
+- [Cisco Configurable Deployment Service](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Configurable_Deployment_Service.pdf): A description of the deployment activities and deliverables in Cisco Advanced Services' Configurable Services.
+- [Cisco IAC 3.1 Configuration Guide](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Cisco%20IAC_3_1_ConfigurationGuide.pdf): Instructions for configuring Cisco Intelligent Automation for Cloud (IAC).
+- [Cisco IT Automation Whitepaper](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Cisco%20IT%20Automation%20Whitepaper.pdf): A whitepaper explaining two types of enterprise IT automation software, how they differ, and how they work together to automate IT operations.
+- [Cisco TEO Auditor Training Guide](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Cisco%20TEO%20Auditor%20Training%20Guide.pdf): A step-by-step training manual that supports consistent, compliant audits.
+- [Data Processing Agreement SOW](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Data%20Processing%20Agreement%20SOW.pdf): Controller-to-processor terms and conditions for a data processing agreement.
+- [Gimmal ERP-Link Administration Guide (partial)](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/Gimmal%20ERP-Link%20Administration%20Guide_partial.pdf): An administration guide for Gimmal ERP-Link, covering how administrators configure and manage the product.
+- [Gimmal ERP-Link iNet.DM 4](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/REPLACE-WITH-INETDM4-FILENAME.pdf): Instructions for installing and configuring the Gimmal Link Suite components.
+- [MOST Semiconductor Data Sheet](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/MOST%20Semiconductor%20Data%20Sheet.pdf): Specifications, operating conditions, and performance characteristics for engineers.
+- [OneVizion Jurisdiction & Contacts Import Runbook](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/OneVizion%20Jurisdiction%20%26%20Contacts%20Import%20Runbook.pdf): The standard operating procedure for importing Jurisdiction and Contact records into OneVizion.
+- [PS5 Quick Start Guide](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/PS5%20Quick%20Start%20Guide.pdf): A visual quick start guide that walks new PS5 owners through hardware setup, from unboxing and connecting to a TV to powering on for the first time.
+- [PayQuicker REST API Documentation](https://docs.payquicker.io/current/#/rest/getting-started/welcome): Getting-started documentation for PayQuicker's REST API, including technical specifications, use cases, and implementation guidance.
+- [TIDAL Enterprise Scheduler (TES) Playbook](https://github.com/juliadegnan/portfolio/blob/main/Welcome%20to%20my%20portfolio!/Samples/TIDAL%20Enterprise%20Scheduler%20%28TES%29%20Playbook.pdf): Workflows, best practices, and troubleshooting for TIDAL Enterprise Scheduler.
+- [The 3dfx Voodoofiles Forum](http://helppage.3dfx.sk/): A reference for 3dfx graphics card issues, covering troubleshooting, compatibility, and performance.
 
 ## Contact
 
