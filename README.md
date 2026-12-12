@@ -24,7 +24,7 @@ This portfolio contains technical documents I've written for developers, enginee
 
 ## How I Work
 
-I'm a principal technical writer focused on APIs, cloud, and DevOps platforms. I write for the people who have to implement, configure, and support these systems, and I work from what the engineers actually built.
+I'm a principal technical writer focused on APIs, cloud, and DevOps platforms. I write for the people who implement, configure, and support these systems, and I base my work on what engineers actually built.
 
 1. **Learn the system.** I review the code, run the features, and walk through workflows with engineers so the docs match how the product behaves.
 2. **Write for the reader.** I document APIs, cloud, and DevOps platforms (AWS, Azure, Salesforce, ServiceNow, SAP, Dynamics 365) in language developers and enterprise teams can follow.
