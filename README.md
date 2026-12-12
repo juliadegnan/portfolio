@@ -27,7 +27,7 @@ To keep large documentation sets consistent, I use templates, naming conventions
 
 ## Samples
 
-- [Amazon Vendor Enrollment and Contact SOP](…): The procedure vendors follow to self-test, certify, enroll, check packaging certification status, and contact Amazon about the Ship in Product Packaging (SIPP) program.
+- [Amazon Vendor Enrollment and Contact SOP](...): The procedure vendors follow to self-test, certify, enroll, check packaging certification status, and contact Amazon about the Ship in Product Packaging (SIPP) program.
 - [Azure Resource Manager Template Runbook](…): Instructions for creating a PowerShell runbook that deploys an Azure Storage account from a Resource Manager template stored in Azure Storage.
 - [Cisco ACS Ransomware Whitepaper](…): An analysis of ransomware threats, with guidance on prevention and response for critical systems.
 - [Cisco Automation BOBJ Accelerator Process Automation](…): Instructions for importing SAP automation packs using the Automation Pack Import Wizard.
